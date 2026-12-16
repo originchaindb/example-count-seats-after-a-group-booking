@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Stars",
+    "seats": 60,
+    "booked": 49
+  },
+  {
+    "id": "Moon",
+    "seats": 40,
+    "booked": 30
+  },
+  {
+    "id": "Orbit",
+    "seats": 35,
+    "booked": 33
+  }
+]
