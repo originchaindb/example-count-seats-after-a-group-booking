@@ -1,6 +1,6 @@
 # Count seats after a group booking
 
-**Planetarium** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#2905) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#count-seats-after-a-group-booking)
+**Planetarium** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#2905)
 
 **Can ten friends sit in the same show?** A school group wants to see the Moon show. The room size sounds large, but thirty seats already have names on them.
 
